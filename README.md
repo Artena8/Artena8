@@ -31,9 +31,6 @@ où je peux à la fois concevoir, implémenter et faire évoluer des solutions u
 ### 📊 Mes stats github :
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Artena8&theme=tokyonight" alt="mystreak"/>
 
-### 🔝 Mes Repos partagés
-![](https://github-contributor-stats.vercel.app/api?username=Artena8&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 

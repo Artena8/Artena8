@@ -2,7 +2,7 @@
 ## Héléna Chevalier
 
 :mortar_board: Étudiante en informatique à l’**Université de Technologie de Troyes (UTT)**  
-:bulb: je me forme à l’ingénierie des **systèmes d’information** et au **développement logiciel**.
+:bulb: je me forme à l’ingénierie des **systèmes d’information** et de la **gestion de projet**.
 
 À long terme, je souhaite évoluer vers un rôle mêlant **développement, architecture et vision produit**,
 où je peux à la fois concevoir, implémenter et faire évoluer des solutions utiles et maintenables.
@@ -12,7 +12,7 @@ où je peux à la fois concevoir, implémenter et faire évoluer des solutions u
 ### :seedling: À propos de moi
 - :smile: Pronoms : **elle / she**
 - :video_game: Jeu favori : **Coral Island**
-- :jigsaw: Je travaille sur des projets mêlant **frontend, backend et DevOps**
+- :jigsaw: Je travaille sur des projets mêlant **créativité et innovation**
 - :brain: J’aime transformer des idées en **produits concrets et utilisables**
 
 ---
